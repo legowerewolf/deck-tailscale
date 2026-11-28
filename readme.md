@@ -18,7 +18,7 @@ the Tailscale community organization, then my write access got removed and I
 couldn't make updates. And the install method changed to something I consider
 messier. So I forked it back and unlinked it.
 
-This is the repo and install method I use on my own Deck.
+This is the repo and install method I use on my own Deck and Frame.
 
 ## Installing Tailscale
 
@@ -43,9 +43,8 @@ You can change settings in:
 
 - launch flags: `/etc/default/tailscaled`
 
-The configuration file at `/etc/default/tailscaled` is left alone, so feel free
-to edit those. If something goes wrong, copy those files somewhere else and
-re-run the install script to get back to a working state.
+If something goes wrong, copy those files somewhere else and re-run the install
+script to get back to a working state.
 
 ## Changing the root filesystem after installing Tailscale
 
