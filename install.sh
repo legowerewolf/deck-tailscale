@@ -64,11 +64,11 @@ tar_dir="${tarball%.tgz}"
 test -d $tar_dir
 
 # create our target directory structure
-mkdir -p tailscale/usr/{bin,sbin,lib/{systemd/system,extension-release.d}}
+mkdir -p tailscale/usr/{bin,lib/{systemd/system,extension-release.d}}
 
 # pull things into the right place in the target dir structure
 cp -rf $tar_dir/tailscale tailscale/usr/bin/tailscale
-cp -rf $tar_dir/tailscaled tailscale/usr/sbin/tailscaled
+cp -rf $tar_dir/tailscaled tailscale/usr/bin/tailscaled
 
 # write a systemd extension-release file
 echo -e "ID=_any" >> tailscale/usr/lib/extension-release.d/extension-release.tailscale
